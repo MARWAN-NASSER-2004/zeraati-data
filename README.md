@@ -9,6 +9,7 @@
 ## المصادر والرخص
 
 - مواعيد الدول غير فلسطين: منظمة الأغذية والزراعة (فاو)، [Crop calendar by country, crop, activity and stage](https://data.apps.fao.org/catalog/dataset/crop-calendar-by-country-crop-activity-and-stage)، رخصة [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). غيّرنا فيها: تقريب المواعيد لنصف شهر، واستبعاد السجلات المتناقضة، وترجمة أسماء المناطق، وإضافة ملاحظات.
+- `estimates` مواعيد تقديرية حسبناها من الحرارة (NASA POWER) ومن مواعيد المناطق القريبة مناخاً، وليست من مصدر زراعي.
 - مواعيد فلسطين: المصادر مكتوبة مع كل موعد.
 - الصور من ويكيميديا كومنز، وكل صورة لها صاحبها ورخصتها في `image_credit` داخل `v1.json`. الصور مصغّرة عن الأصل.
 
